@@ -4,8 +4,10 @@ https://github.com/jcoenraadts/hid-sharp
 worky:  
 https://www.nuget.org/packages/HidSharp/ (https://www.zer7.com/software/hidsharp)  
 - https://spin.atomicobject.com/2013/09/01/hidsharp-usb-hid-net/  
-- https://www.nuget.org/packages/HIDDevices/  
+- https://www.nuget.org/packages/HIDDevices/ (https://github.com/DevDecoder/HIDDevices)  
 
 not tested:  
 https://www.nuget.org/packages/Hid.Net/ (https://github.com/MelbourneDeveloper/Device.Net)  
 https://github.com/mikeobrien/HidLibrary  
+https://github.com/nefarius/ScpToolkit  
+
