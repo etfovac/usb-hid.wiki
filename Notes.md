@@ -3,12 +3,13 @@ working:
 
 
 https://www.codeproject.com/Articles/830856/Microchip-PIC-F-USB-Stack  
-https://www.codeproject.com/Articles/832135/Microchip-PIC-F-USB-Stack-Part [Reports, Read, Write, Devices - only VID,PID attributes - modification needed]  
+🔨 https://www.codeproject.com/Articles/832135/Microchip-PIC-F-USB-Stack-Part  
+[Reports, Read, Write, Devices - only VID,PID attributes - modification needed]  
 📎 https://www.codeproject.com/Tips/530836/Csharp-USB-HID-Interface  
 📎 📈 :construction: https://github.com/spiliot/USBHid [too complex, no example, not tested, derived]
 
-⚠️ 📈 https://www.nuget.org/packages/HidSharp/  (https://www.zer7.com/software/hidsharp, https://forum.zer7.com/)  
-[✔️ Device Listed, ✔️ Reports, ✔️ Read; ❌ Write not supported, no example for Write, too complex]  
+⚠️ 📈 🔨 https://www.nuget.org/packages/HidSharp/  (https://www.zer7.com/software/hidsharp, https://forum.zer7.com/)  
+[✔️ Devices - only VID,PID - modification, ✔️ Reports, ✔️ Read; ❌ Write not supported, no example for Write, too complex]  
 📎 https://spin.atomicobject.com/2013/09/01/hidsharp-usb-hid-net/ [derived]  
 📎 📈 https://www.nuget.org/packages/HIDDevices/  (https://github.com/DevDecoder/HIDDevices) [too complex, derived]  
 
@@ -22,6 +23,7 @@ not tested:
 
 ---
 not working:  
-> https://github.com/soldernerd/HID_Utility  (https://www.nuget.org/packages/HidUtilityNuget/) [✔️ Device Listed; ❌ R&W are not thread safe]  
+> 🔨 https://github.com/soldernerd/HID_Utility  (https://www.nuget.org/packages/HidUtilityNuget/)  
+[✔️ Devices - only VID,PID - modification; ❌ R&W are not thread safe]  
 > https://github.com/jcoenraadts/hid-sharp  
 > https://github.com/Slion/SharpLibHid  
