@@ -1,16 +1,24 @@
-not working:  
-> https://github.com/soldernerd/HID_Utility  (https://www.nuget.org/packages/HidUtilityNuget/, not thread safe)  
-> https://github.com/jcoenraadts/hid-sharp  
-> https://github.com/Slion/SharpLibHid  
 
 working:  
-https://www.nuget.org/packages/HidSharp/  (https://www.zer7.com/software/hidsharp, https://forum.zer7.com/)  
+
+https://www.codeproject.com/Tips/530836/Csharp-USB-HID-Interface  
+https://www.codeproject.com/Articles/830856/Microchip-PIC-F-USB-Stack  
+https://www.codeproject.com/Articles/832135/Microchip-PIC-F-USB-Stack-Part  
+
+https://www.nuget.org/packages/HidSharp/  (https://www.zer7.com/software/hidsharp, https://forum.zer7.com/) [+ Device Listed, + Reports, + Read; - Write not supported]  
 > https://spin.atomicobject.com/2013/09/01/hidsharp-usb-hid-net/  
-> https://www.nuget.org/packages/HIDDevices/  (https://github.com/DevDecoder/HIDDevices)  
+> https://www.nuget.org/packages/HIDDevices/  (https://github.com/DevDecoder/HIDDevices) [- too complex]  
 
-https://github.com/mikeobrien/HidLibrary  (https://www.nuget.org/packages/hidlibrary/)  
+https://github.com/mikeobrien/HidLibrary  (https://www.nuget.org/packages/hidlibrary/) [- too complex]  
 
+---
 not tested:  
-https://github.com/MelbourneDeveloper/Device.Net  (https://www.nuget.org/packages/Hid.Net/)  
+
+https://github.com/MelbourneDeveloper/Device.Net  (https://www.nuget.org/packages/Hid.Net/) [- too complex]  
 https://github.com/nefarius/ScpToolkit  
 
+---
+not working:  
+> https://github.com/soldernerd/HID_Utility  (https://www.nuget.org/packages/HidUtilityNuget/) [+ Device Listed; - R&W are not thread safe]  
+> https://github.com/jcoenraadts/hid-sharp  
+> https://github.com/Slion/SharpLibHid  
