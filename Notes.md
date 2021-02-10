@@ -4,7 +4,7 @@ working:
 
 https://www.codeproject.com/Articles/830856/Microchip-PIC-F-USB-Stack  
 🔨 https://www.codeproject.com/Articles/832135/Microchip-PIC-F-USB-Stack-Part  
-[Reports, Read, Write, Devices - only VID,PID attributes - modification needed]  
+[Reports, Read, Write, Devices - only VID,PID, not from connected - modification]  
 📎 https://www.codeproject.com/Tips/530836/Csharp-USB-HID-Interface  
 📎 📈 :construction: https://github.com/spiliot/USBHid [too complex, no example, not tested, derived]
 
