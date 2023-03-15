@@ -1,1 +1,1 @@
-[hid](https://github.com/etfovac/hid) is maintained by [etfovac](https://github.com/etfovac).
+[hid](https://github.com/etfovac/usb-hid) is maintained by [etfovac](https://github.com/etfovac).
